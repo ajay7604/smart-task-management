@@ -8,7 +8,7 @@ from app.core.config import settings
 from app.core.database import Base
 
 # Import models so SQLAlchemy registers their tables
-from app.models import Task
+from app.models import Task , User , APIKey
 
 config = context.config
 
